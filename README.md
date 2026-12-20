@@ -39,10 +39,10 @@
 ---
 
 ### 🚀 Portfolio Roadmap (In Progress)
-I'm actively building and publishing open-source projects aligned with my Autonomy Technologies studies and signal-processing background:
-- 🧠 **EEG / Non-Invasive BCI Signal Analysis** — Frequency-domain (FFT/PSD) alpha-band processing & statistical validation pipeline *(coming soon)*
-- 🧭 **2D Sensor Fusion & State Estimation** — Extended Kalman Filter (EKF) in Python & C++ *(planned)*
-- 🤖 **Mobile Robot Planning & Control** — A\* / RRT\* path planning & trajectory tracking simulator *(planned)*
+I'm actively building and publishing open-source projects aligned with my Autonomy Technologies studies:
+- 🧭 **2D Sensor Fusion & Localization (`ekf-sensor-fusion-cpp`)** — Extended Kalman Filter fusing IMU/odometry & GPS in Modern C++17 & Python *(in progress)*
+- 🤖 **ROS 2 Autonomous Navigation (`ros2-autonomous-nav-sim`)** — Mobile robot SLAM, Nav2 & custom C++ obstacle-avoidance node in Gazebo *(planned)*
+- 🗺️ **Motion Planning & Control (`motion-planning-control-bench`)** — A\* / RRT\* path planning & PID / Pure Pursuit / MPC trajectory tracking benchmark *(planned)*
 - 🇩🇪 **[german-vocab-flashcards](https://github.com/zarintasmin/german-vocab-flashcards)** — Interactive Python flashcard & quiz app for learning German vocabulary
 
 ---
